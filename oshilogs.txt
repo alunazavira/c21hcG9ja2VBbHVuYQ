@@ -12,39 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Aluna =====
-[1]Aluna       |12:19:53 | 01-01-2027| login OK @alunazavira | score=5290 rank=702
-[1]Aluna       |12:19:53 | 01-01-2027| serverTime=2027-01-01T12:19:52.000Z local=2027-01-01T12:19:53.023Z
+[1]Aluna       |11:12:56 | 02-01-2027| login OK @alunazavira | score=5330 rank=696
+[1]Aluna       |11:12:56 | 02-01-2027| serverTime=2027-01-02T11:12:56.000Z local=2027-01-02T11:12:56.368Z
 --> [1]Aluna menjalankan: Claim Daily
-[1]Aluna       |12:19:54 | 01-01-2027| daily: OK +10 poin score=5300
---> [1]Aluna menjalankan: Auto All Tasks (3 pending)
-[1]Aluna       |12:19:56 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/alunazavira/status/2138972935097177756
-[1]Aluna       |12:19:56 | 01-01-2027| delay 10s...
-[1]Aluna       |12:20:08 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/alunazavira/status/2138972920568420798
-[1]Aluna       |12:20:08 | 01-01-2027| delay 10s...
-[1]Aluna       |12:20:19 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/alunazavira/status/2138973117456544769
-[1]Aluna       |12:20:19 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Aluna       |12:20:21 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/alunazavira/status/2138973288542174946
+[1]Aluna       |11:12:57 | 02-01-2027| daily: OK +10 poin score=5340
+--> [1]Aluna menjalankan: Auto All Tasks (5 pending)
+[1]Aluna       |11:12:59 | 02-01-2027| [1/5] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alunazavira/status/2139318729074078365
+[1]Aluna       |11:12:59 | 02-01-2027| delay 10s...
+[1]Aluna       |11:13:10 | 02-01-2027| [2/5] 0df2465c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alunazavira/status/2139318512440785806
+[1]Aluna       |11:13:10 | 02-01-2027| delay 10s...
+[1]Aluna       |11:13:22 | 02-01-2027| [3/5] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alunazavira/status/2139318838983764540
+[1]Aluna       |11:13:22 | 02-01-2027| delay 10s...
+[1]Aluna       |11:13:33 | 02-01-2027| [4/5] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alunazavira/status/2139318697835687961
+[1]Aluna       |11:13:33 | 02-01-2027| delay 10s...
+[1]Aluna       |11:13:44 | 02-01-2027| [5/5] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/alunazavira/status/2139318832653820968
+[1]Aluna       |11:13:44 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Aluna       |11:13:45 | 02-01-2027| [1/1] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139314048231772 | proof=https://x.com/alunazavira/status/2139318653444943933
 --> [1]Aluna menjalankan: Watch Anime
-[1]Aluna       |12:20:21 | 01-01-2027| watch: semua video sudah completed
+[1]Aluna       |11:13:46 | 02-01-2027| watch: semua video sudah completed
 --> [1]Aluna menjalankan: Read Article
-[1]Aluna       |12:20:22 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Aluna       |12:20:22 | 01-01-2027| mint eligibility: {"userId":"1917978478068338688","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@alunazavira","status":"submitted","revision":"139d3419-6f24-4159-bc99-4faadbed5f
-[1]Aluna       |12:20:22 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Aluna       |11:13:47 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Aluna       |11:13:48 | 02-01-2027| mint eligibility: {"userId":"1917978478068338688","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@alunazavira","status":"submitted","revision":"139d3419-6f24-4159-bc99-4faadbed5f
+[1]Aluna       |11:13:48 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Aluna menjalankan: Quiz Anime
 --> [1]Aluna menjalankan: Music Missions (realtime, bisa lama!)
-[1]Aluna       |12:20:23 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Aluna       |12:20:24 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Aluna       |12:20:24 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Aluna       |12:20:24 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Aluna       |11:13:49 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Aluna       |11:13:49 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Aluna       |11:13:49 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Aluna       |11:13:49 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Aluna menjalankan: Claim Missions
-[1]Aluna       |12:20:24 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Aluna       |12:20:24 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Aluna       |12:20:24 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Aluna       |11:13:49 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Aluna       |11:13:49 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Aluna       |11:13:49 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Aluna menjalankan: Check Eligibility
 
 --- eligibility [1]Aluna ---
-  @alunazavira | score=5290 rank=702
-  tasks    [###########---------] 4/7
+  @alunazavira | score=5330 rank=696
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Aluna menjalankan: Read Manga
-[1]Aluna       |12:20:26 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Aluna       |11:13:51 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Aluna menjalankan: Get Gift
-[1]Aluna       |12:20:28 | 01-01-2027| gift: 3/12 belum diterima
-[1]Aluna       |12:20:29 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Aluna       |12:20:31 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Aluna       |12:20:34 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Aluna       |11:13:53 | 02-01-2027| gift: 3/12 belum diterima
+[1]Aluna       |11:13:53 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Aluna       |11:13:56 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Aluna       |11:13:58 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Aluna menjalankan: Setup Profile
-[1]Aluna       |12:20:36 | 01-01-2027| profile: bio="https://x.com/alunazavira" fav=oshi rewardAt=1791710880
-[1]Aluna       |12:20:36 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Aluna       |11:14:00 | 02-01-2027| profile: bio="https://x.com/alunazavira" fav=oshi rewardAt=1791710880
+[1]Aluna       |11:14:00 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Aluna menjalankan: Bind Wallet
-[1]Aluna       |12:20:37 | 01-01-2027| wallet: sudah terikat FGCKrnD6H1... (solana)
+[1]Aluna       |11:14:01 | 02-01-2027| wallet: sudah terikat FGCKrnD6H1... (solana)
 
 == RINGKASAN ==
-- Aluna: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Aluna: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
